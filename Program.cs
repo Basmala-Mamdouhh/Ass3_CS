@@ -31,12 +31,12 @@ class Program
         }
         #endregion
     
-        #region  QUESTION 4
+        //#region  QUESTION 4
         // Throw format exception, because string "s" has a letter 'a' and fail to convert it
         //string s = "12a";
         //int x = int.Parse(s);
         //Console.WriteLine(x);
-        #endregion
+        //#endregion
         
         #region  QUESTION 5
         string s = "12a";
@@ -50,14 +50,14 @@ class Program
         }
         #endregion
         
-        #region  QUESTION 6
+        //#region  QUESTION 6
         // Print 11, make explicit casting to o from object to int
         //object o = 10;
         //int a = (int)o;
         //Console.WriteLine(a + 1);
-        #endregion
+        //#endregion
         
-        #region  QUESTION 7
+        //#region  QUESTION 7
         // Throw exception InvalidCast, 10 was boxed as an int and the convert type must match the box type 
         //object o = 10;
         //long x = (long)o;
@@ -73,9 +73,9 @@ class Program
         //{
             //Console.WriteLine("Invalid cast!");
         //}
-        #endregion
+        //#endregion
         
-        #region  QUESTION 8
+        //#region  QUESTION 8
         //object o = 10;
         //long x;
 
@@ -88,8 +88,8 @@ class Program
           //  x = -1;
         //}
 
-        Console.WriteLine(x);
-        #endregion
+        //Console.WriteLine(x);
+        //#endregion
         
         #region  QUESTION 9
         // blank line, the name can be null and his length as well
@@ -105,36 +105,36 @@ class Program
         Console.WriteLine(length);
         #endregion
         
-        #region  QUESTION 11
+        //#region  QUESTION 11
         // It is unsafe because ?? only handles null values, not invalid formats,
         // so int.TryParse should be used to avoid exceptions.
         //string? s = null;
         //int x = int.Parse(s ?? "0");
         //Console.WriteLine(x);
-        #endregion
+        //#endregion
         
-        #region  QUESTION 12
+        //#region  QUESTION 12
         // throws a NullReferenceException, because ! ignores null safety at compile time but does not prevent a runtime
         //string? s = null;
         //Console.WriteLine(s!.Length);
         //Console.WriteLine(s?.Length ?? 0);  // handled
-        #endregion
+        //#endregion
         
-        #region  QUESTION 13
+        //#region  QUESTION 13
         // print 0
         //string? s = null;
         //int x = int.Parse(s ?? "0");
         //Console.WriteLine(x);
-        #endregion
+        //#endregion
         
-        #region  QUESTION 14
+        //#region  QUESTION 14
         //string? s = null;
         // A => Throws ArgumentNullException, does not accept null
         // int a = int.Parse(s);
         // B => Prints 0, safely handles null and returns the default value 0.
         //int b = Convert.ToInt32(s);
         //Console.WriteLine(b);
-        #endregion
+        //#endregion
         
         #region  QUESTION 15
         string? user = null;
